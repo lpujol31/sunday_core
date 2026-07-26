@@ -1,0 +1,20 @@
+name: sunday_core
+description: >-
+  Logique métier partagée entre l'app mobile Sunday Tracker et le viewer web
+  Sunday Live (calcul du dénivelé, nature des points de passage). Source unique
+  pour que les deux projets affichent des résultats identiques.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.11.5
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+
+flutter:
